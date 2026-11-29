@@ -2,8 +2,7 @@
 
 yarn-classic-purifier keeps Yarn Classic's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 For Yarn 2 and later, use
 [yarn-berry-purifier](https://github.com/nix-purifiers/yarn-berry-purifier).
